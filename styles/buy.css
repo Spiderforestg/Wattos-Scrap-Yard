@@ -46,6 +46,13 @@ body {
     color: #573626;
 }
 
+p {
+    text-align: center;
+    color: #573626;
+    font-family: Oswald;
+    font-size: 20px;
+}
+
 footer {
     background-color: #70452F;
     display: flex;
@@ -60,6 +67,7 @@ footer {
     font-size: 25px;
     align-self: flex-end;
     color: #4F7774;
+    font-family: Orbitron;
 }
 #footer_logo {
     height: 75px;
@@ -75,7 +83,7 @@ footer {
 #slang h4 {
     margin: 0;
     font-size: 20px;
-    font-family: aurebesh;
+    font-family: aurebesh, oswald;
     color: #4F7774;
 }
 
@@ -97,6 +105,7 @@ nav a {
     display: flex;
     align-items: center;
     justify-content: center;
+    font-family: Orbitron;
     
     font-size: 25px;
     text-decoration: none;

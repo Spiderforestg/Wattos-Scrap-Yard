@@ -15,15 +15,23 @@ body {
 }
 
 #title {
+    position: relative;
+    top: -100px;
+
     display: flex;
     flex-direction: column;
     justify-content: center;
+
+    animation: fadeIn linear both;
+    animation-timeline: view();
+    animation-range: entry 65% cover 70%;
 }
 #title h1{
     text-align: center;
     font-family: Orbitron;
     margin-bottom: 0;
     color: #4F7774;
+    padding-top: 15px;
 }
 #title #aurebesh {
     margin-top: 0;
@@ -34,6 +42,7 @@ body {
     width: 200px;
     height: 200px;
     align-self: center;
+    padding-top: 15px;
 }
 
 #content{
@@ -44,6 +53,9 @@ body {
 p {
     text-align: center;
     color: #573626;
+    font-family: Oswald;
+    font-size: 20px;
+    margin-top: -50px;
 }
 
 #navigation {
@@ -84,6 +96,7 @@ footer {
     font-size: 25px;
     align-self: flex-end;
     color: #4F7774;
+    font-family: Orbitron;
 }
 #footer_logo {
     height: 75px;
@@ -99,7 +112,7 @@ footer {
 #slang h4 {
     margin: 0;
     font-size: 20px;
-    font-family: aurebesh;
+    font-family: aurebesh, oswald;
     color: #4F7774;
 }
 
@@ -124,23 +137,24 @@ nav a {
     
     font-size: 25px;
     text-decoration: none;
+    font-family: Orbitron;
 
     transition: width .5s;
 }
 nav :nth-child(1) {
     position: relative;
     width: 200px;
-    top: 740px;
+    top: 700px;
 }
 nav :nth-child(2) {
     position: relative;
     width: 200px;
-    top: 741px;
+    top: 701px;
 }
 nav :nth-child(3) {
     position: relative;
     width: 200px;
-    top: 742px;
+    top: 702px;
 }
 nav a:hover{
     width: 220px;
@@ -157,11 +171,19 @@ nav a:hover{
     100% {
         opacity: 0;
     }
-    60% {
+    55% {
         opacity: 1;
     }
-    75% {
+    95% {
         opacity: 0;
     }
 }
 
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
