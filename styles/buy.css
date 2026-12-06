@@ -15,9 +15,16 @@ body {
 }
 
 #title {
+    position: relative;
+    top: -100px;
+
     display: flex;
     flex-direction: column;
     justify-content: center;
+
+    animation: fadeIn linear both;
+    animation-timeline: view();
+    animation-range: entry 75% cover 80%;
 }
 #title h1{
     text-align: center;
@@ -93,53 +100,39 @@ nav {
 }
 nav a {
     background-color: #70452F;
-    color:#4F7774;
+    color:#66a29e;
     border-radius: 0 150px 150px 0;
     height: 50px;
     
     display: flex;
     align-items: center;
     justify-content: center;
-    font-family: Orbitron;
     
     font-size: 25px;
     text-decoration: none;
+    font-family: Orbitron;
 
     transition: width .5s;
+
+    z-index: 5;
 }
 nav :nth-child(1) {
     position: relative;
     width: 200px;
-    top: 740px;
+    top: 700px;
 }
 nav :nth-child(2) {
     position: relative;
     width: 200px;
-    top: 741px;
+    top: 701px;
 }
 nav :nth-child(3) {
     position: relative;
     width: 200px;
-    top: 742px;
+    top: 702px;
 }
 nav a:hover{
     width: 220px;
-}
-
-
-#head {
-    position: relative;
-}
-
-#head h1 {
-    font-family: Orbitron;
-    color: #4F7774;
-    display: inline;
-    Position: absolute;
-    top: 30%;
-    left: 32%;
-    font-size: 64px;
-    text-shadow: 5px 5px #764227;
 }
 
 #product{
@@ -159,4 +152,48 @@ nav a:hover{
     font-family: Oswald;
     font-size: 20px;
     margin: 0;
+}
+
+#main_pic {
+    animation-name: fadeOut;
+    animation-timeline: view()
+}
+
+#head {
+    position: relative;
+
+    animation-name: fadeOut;
+    animation-timeline: view()
+}
+
+#head h1 {
+    font-family: Orbitron;
+    color: #4F7774;
+    display: inline;
+    Position: absolute;
+    top: 30%;
+    left: 32%;
+    font-size: 64px;
+    text-shadow: 5px 5px #764227;
+}
+
+@keyframes fadeOut {
+    100% {
+        opacity: 0;
+    }
+    55% {
+        opacity: 1;
+    }
+    95% {
+        opacity: 0;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
 }
