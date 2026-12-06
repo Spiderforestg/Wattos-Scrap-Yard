@@ -140,6 +140,8 @@ nav a {
     font-family: Orbitron;
 
     transition: width .5s;
+
+    z-index: 5;
 }
 nav :nth-child(1) {
     position: relative;
@@ -165,6 +167,24 @@ nav a:hover{
 #main_pic {
     animation-name: fadeOut;
     animation-timeline: view()
+}
+
+#head {
+    position: relative;
+
+    animation-name: fadeOut;
+    animation-timeline: view()
+}
+
+#head h1 {
+    font-family: Orbitron;
+    color: #4F7774;
+    display: inline;
+    Position: absolute;
+    top: 30%;
+    left: 26%;
+    font-size: 64px;
+    text-shadow: 5px 5px #764227;
 }
 
 @keyframes fadeOut {
