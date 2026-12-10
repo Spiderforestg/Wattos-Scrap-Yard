@@ -47,12 +47,19 @@ body {
     padding-left: 10%;
     padding-right: 10%;
     margin-bottom: 25px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
 }
 #description {
     text-align: center;
     color: #573626;
     font-family: Oswald;
     font-size: 20px;
+
+    padding-left: 10%;
+    padding-right: 10%;
+    margin-bottom: 25px;
 }
 
 footer {
